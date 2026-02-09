@@ -73,4 +73,5 @@ Une version **bonus** ajoute des ennemis et des animations et un compteur de mou
 ## 🫐 Auteur
 
 * Océane (ocviller)
+* Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
