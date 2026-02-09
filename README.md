@@ -60,6 +60,10 @@ Une version **bonus** ajoute des ennemis et des animations et un compteur de mou
 ```bash
 ./so_long maps/map1.ber || ./so_long_bonus bonus/maps/map4.ber
 ```
+<p align="center">
+  <img width="1020" height="545" alt="image" src="https://github.com/user-attachments/assets/d193c1ae-7fdf-4c92-b212-75b0bf3d7f06" />
+</p>
+
 ---
 
 ## 🖼️ Note du projet
