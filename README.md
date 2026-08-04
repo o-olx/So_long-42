@@ -1,4 +1,4 @@
-# so_long - 42
+# so_long - 42 | [FRENCH VERSION] _english below_
 
 ## 📚 Description
 
@@ -79,3 +79,90 @@ Une version **bonus** ajoute des ennemis et des animations et un compteur de mou
 * Océane (ocviller)
 * Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
+
+---
+
+# so_long - 42 | [ENGLISH VERSION]
+
+## 📚 Description
+
+`so_long` is a graphical project from the 42 curriculum that uses the **MiniLibX** library.
+The goal is to create a small 2D game where the player must collect every collectible and reach the exit while following the map's rules.
+
+A **bonus** version adds enemies, animations, and an on-screen move counter.
+
+---
+
+## 📦 Objectives
+
+* Load and validate a `.ber` map
+* Render a 2D map using sprites
+* Handle player movement and collectible collection
+* Bonus: animations and enemies
+
+---
+
+## 🔁 Map Symbols
+
+| Symbol | Meaning                  |
+| ------ | ------------------------ |
+| `1`    | Wall                     |
+| `0`    | Floor                    |
+| `P`    | Player starting position |
+| `C`    | Collectible              |
+| `E`    | Exit                     |
+| `M`    | Enemy (bonus)            |
+
+---
+
+## ⌨️ Controls
+
+| Key        | Action        |
+| ---------- | ------------- |
+| `W` or `↑` | Move Up       |
+| `S` or `↓` | Move Down     |
+| `A` or `←` | Move Left     |
+| `D` or `→` | Move Right    |
+| `ESC`      | Quit the game |
+
+---
+
+## ⚙️ Compilation
+
+| Command       | Description                             |
+| ------------- | --------------------------------------- |
+| `make`        | Compiles `so_long`                      |
+| `make bonus`  | Compiles the bonus version              |
+| `make clean`  | Removes object files (`.o`)             |
+| `make fclean` | Removes object files and the executable |
+| `make re`     | Cleans and recompiles the project       |
+
+---
+
+## 🚀 Example
+
+```bash
+./so_long maps/map1.ber || ./so_long_bonus bonus/maps/map4.ber
+```
+
+<p align="center">
+  <img width="1020" height="545" alt="image" src="https://github.com/user-attachments/assets/d193c1ae-7fdf-4c92-b212-75b0bf3d7f06" />
+</p>
+
+---
+
+## 🖼️ Project Grade
+
+<p align="center">
+  <img width="199" height="169" alt="image" src="https://github.com/user-attachments/assets/0f81d37f-0483-4001-948e-bc940ce6b006" />
+</p>
+
+---
+
+## 🫐 Author
+
+* Océane (ocviller)
+* March 2025 Piscine
+* Project completed at 42 Paris in 2025
+
+
